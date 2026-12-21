@@ -64,8 +64,8 @@ export function Wizard({ onRequestPdf }: { onRequestPdf?: () => void }) {
         <p className="mb-1.5 flex items-center justify-center gap-1 text-[11px] text-gray-500">
           <CloudCheck className="size-3.5" />{savedAt ? `自動保存済み（${savedAt}）` : 'この端末に自動保存されます'}
         </p>
-        <div className="grid grid-cols-[1fr_1.2fr] gap-2">
-          <button type="button" onClick={() => setPreview(true)} className="flex min-h-12 items-center justify-center gap-1 rounded-xl border border-navy/30 text-[13px] font-bold text-navy">
+        <div className="grid grid-cols-[1.15fr_1fr] gap-2">
+          <button type="button" onClick={() => setPreview(true)} className="flex min-h-12 items-center justify-center gap-1 whitespace-nowrap rounded-xl border border-navy/30 px-1 text-[12px] font-bold text-navy">
             <Eye className="size-4" />プレビュー（1・2枚目）
           </button>
           <button type="button" onClick={() => go(step + 1)} disabled={last} className="flex min-h-12 items-center justify-center gap-1 rounded-xl bg-navy text-base font-bold text-white disabled:bg-gray-300">

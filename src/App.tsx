@@ -39,8 +39,8 @@ function Shell() {
       </header>
 
       {/* スマホ幅フレーム */}
-      <main className="min-h-0 flex-1 sm:py-4">
-        <div className="relative mx-auto h-full w-full max-w-[430px] overflow-hidden bg-white shadow-xl sm:rounded-[28px] sm:ring-8 sm:ring-gray-900">
+      <main className="min-h-0 flex-1 bg-[#c4c8ce] sm:py-4">
+        <div className="relative mx-auto h-full w-full overflow-hidden bg-white sm:aspect-[390/844] sm:w-auto sm:max-w-full">
           {mode === 'web' ? <Wizard /> : <LineDemo key={chatKey} explain={explain} />}
         </div>
       </main>
