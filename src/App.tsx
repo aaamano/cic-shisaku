@@ -18,7 +18,7 @@ function Shell() {
       {/* MTGコントロールバー */}
       <header className="shrink-0 bg-navy-dark text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-3 py-2">
-          <p className="mr-1 hidden text-xs font-bold text-white/70 sm:block">CIC職人ジョブ｜LINE施策MTG プロトタイプ</p>
+          <p className="mr-1 hidden text-xs font-bold text-white/70 sm:block">CIC職人ジョブ｜LINEで履歴書作成</p>
           <div className="flex rounded-lg bg-white/10 p-0.5">
             <TabBtn active={mode === 'web'} onClick={() => setMode('web')} icon={<FileText className="size-3.5" />}><span className="sm:hidden">PDF作成</span><span className="hidden sm:inline">Web/LIFF単体（PDF作成）</span></TabBtn>
             <TabBtn active={mode === 'line'} onClick={() => setMode('line')} icon={<MessageCircle className="size-3.5" />}><span className="sm:hidden">LINEデモ</span><span className="hidden sm:inline">LステップUIデモ（LINE画面）</span></TabBtn>
